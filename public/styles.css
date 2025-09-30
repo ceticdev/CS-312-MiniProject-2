@@ -1,0 +1,86 @@
+body {
+    font-family: 'Merriweather', serif;
+    background-color: #f4f4f4;
+  }
+  
+.container {
+    /* set container max width and center it */
+    max-width: 1200px;
+    margin: 0 auto;
+    /* add some padding */
+    padding: 20px;
+    background-color: white;
+    /* rounded corners */
+    border-radius: 10px;
+    /* box shadow */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+/* style the main heading */
+h1 {
+    font-family: 'Merriweather', serif;
+    text-align: center;
+    color: #343a40;
+  }
+
+/* style the secondary heading */
+h2 {
+    color: #28a745;
+  }
+
+.form-control {
+    /* add rounded corners to the form inputs */
+    border-radius: 0.25rem;
+  }
+  
+.btn {
+    /* add margin to the top of the buttons */
+    margin-top: 10px;
+  }
+  
+/* error text */
+.text-danger {
+    /* add margin to the top of the error text */
+    margin-top: 20px;
+  }
+
+/* custom button for random cocktail */
+.custom-button {
+  background-color: #007bff;
+  color: white;
+  /* transition for the background color change */
+  transition: background-color 0.3s ease;
+}
+
+/* custom button on hover event */
+.custom-button:hover {
+  background-color: #0056b3;
+  color: white;
+}
+
+.cocktail-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+ul.ingredients-list {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+ul.ingredients-list li {
+  margin-bottom: 5px;
+}
+
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  /* transition for the box shadow change */
+  transition: 0.3s;
+}
+
+/* cards on hover event */
+.card:hover {
+  /* make the box shadow more prominent on hover */
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+}
